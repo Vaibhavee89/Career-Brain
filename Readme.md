@@ -12,9 +12,6 @@ can query it (`search_brain`, `get_page`, `get_resume`, `recent_wins`) and
 answer things like "what's my strongest project with LLM integration?" with
 real citations. Right now it's phase 1: structure and seed content.
 
-> This repo started as a Discord bot. It was renamed to Career Brain on
-> 2026-10-17. The original code is in git history, and the Discord platform
-> support lives on as an adapter in `src/careerbrain/adapters/discord_bot.py`.
 
 ## 📁 Structure
 
